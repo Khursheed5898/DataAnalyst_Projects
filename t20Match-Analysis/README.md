@@ -117,41 +117,40 @@ Live Power BI Desktop dashboard showing Strike Rate, Batting Average, Boundary %
 
 ```
 DataAnalyst_Projects/
-└── PROJECTS/
-    └── t20Match-Analysis/
-        ├── t20_csv_files/                    # Cleaned dataset CSVs (Fact & Dim)
-        │   ├── dim_match_summary.csv
-        │   ├── dim_players.csv
-        │   ├── dim_players_no_images.csv
-        │   ├── fact_bating_summary.csv
-        │   └── fact_bowling_summary.csv
-        ├── t20_Data_Preprocessing/           # Data Cleaning & Transformation Notebooks
-        │   └── t20_data_preprocessing.ipynb
-        ├── t20_Json_Files/                   # Raw JSON Scraped Data
-        │   ├── t20_wc_batting_summary.json
-        │   ├── t20_wc_bowling_summary.json
-        │   ├── t20_wc_match_results.json
-        │   └── t20_wc_player_info.json
-        ├── Web_Scrapping_Codes/              # Web Scraper Scripts
-        │   ├── t20_wc_batting_summary.js
-        │   ├── t20_wc_bowling_summary.js
-        │   ├── t20_wc_match_results.js
-        │   └── t20_wc_player_info.js
-        ├── visualizations/                   # Exported architecture & EDA chart PNGs
-        ├── IMG1.png                          # Power BI Dashboard Screenshot
-        ├── DAX-Measures-and-Calculated-Columns.xlsx
-        ├── Dashboarding-Tips.pdf
-        ├── Mock-Up.pptx
-        ├── Step - 01.pbix
-        ├── Step - 02.pbix
-        ├── t20Match_Analysis.ipynb
-        ├── t20Match_Analysis.pbix
-        ├── t20Match_Analysis02.pbix
-        ├── t20match_Power_Query.pbix
-        ├── generate_visuals.py               # Generates architecture & performance charts
-        ├── requirements.txt
-        ├── .gitignore
-        └── README.md
+└── t20Match-Analysis/
+    ├── t20_csv_files/                    # Cleaned dataset CSVs (Fact & Dim)
+    │   ├── dim_match_summary.csv
+    │   ├── dim_players.csv
+    │   ├── dim_players_no_images.csv
+    │   ├── fact_bating_summary.csv
+    │   └── fact_bowling_summary.csv
+    ├── t20_Data_Preprocessing/           # Data Cleaning & Transformation Notebooks
+    │   └── t20_data_preprocessing.ipynb
+    ├── t20_Json_Files/                   # Raw JSON Scraped Data
+    │   ├── t20_wc_batting_summary.json
+    │   ├── t20_wc_bowling_summary.json
+    │   ├── t20_wc_match_results.json
+    │   └── t20_wc_player_info.json
+    ├── Web_Scrapping_Codes/              # Web Scraper Scripts
+    │   ├── t20_wc_batting_summary.js
+    │   ├── t20_wc_bowling_summary.js
+    │   ├── t20_wc_match_results.js
+    │   └── t20_wc_player_info.js
+    ├── visualizations/                   # Exported architecture & EDA chart PNGs
+    ├── IMG1.png                          # Power BI Dashboard Screenshot
+    ├── DAX-Measures-and-Calculated-Columns.xlsx
+    ├── Dashboarding-Tips.pdf
+    ├── Mock-Up.pptx
+    ├── Step - 01.pbix
+    ├── Step - 02.pbix
+    ├── t20Match_Analysis.ipynb
+    ├── t20Match_Analysis.pbix
+    ├── t20Match_Analysis02.pbix
+    ├── t20match_Power_Query.pbix
+    ├── generate_visuals.py               # Generates architecture & performance charts
+    ├── requirements.txt
+    ├── .gitignore
+    └── README.md
 ```
 
 ---
@@ -161,7 +160,7 @@ DataAnalyst_Projects/
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/Khursheed5898/DataAnalyst_Projects.git
-cd DataAnalyst_Projects/PROJECTS/t20Match-Analysis
+cd DataAnalyst_Projects/t20Match-Analysis
 ```
 
 ### 2. Set Up Python Environment

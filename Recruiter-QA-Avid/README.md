@@ -77,7 +77,7 @@ Recruiter-QA-Avid/
 ### Clone Repository
 ```bash
 git clone https://github.com/Khursheed5898/DataAnalyst_Projects.git
-cd DataAnalyst_Projects/PROJECTS/Recruiter-QA-Avid
+cd DataAnalyst_Projects/Recruiter-QA-Avid
 ```
 
 ### Option A: 1-Click Launch (Recommended on Windows)

@@ -123,7 +123,7 @@ Comparing churn across order frequency, discount tiers, and delivery delay exper
 ### 1. Clone & Set Up Environment
 ```bash
 git clone https://github.com/Khursheed5898/DataAnalyst_Projects.git
-cd "DataAnalyst_Projects/PROJECTS/E-Com-Sales"
+cd "DataAnalyst_Projects/E-Com-Sales"
 python -m pip install -r requirements.txt
 ```
 

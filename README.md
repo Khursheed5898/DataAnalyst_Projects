@@ -35,9 +35,9 @@ A curated collection of end-to-end Data Analytics, Machine Learning, and Busines
 
 | # | Project Name | Tech Stack | Domain / Dataset | Key Highlights |
 |---|:---|:---|:---|:---|
-| 1 | **[t20Match-Analysis](./PROJECTS/t20Match-Analysis)** | Python, Pandas, Power BI, DAX, Power Query | Cricket / T20 World Cup | Best 11 team selection using role-based metric filtering & interactive Power BI dashboard |
-| 2 | **[E-Com-Sales](./PROJECTS/E-Com-Sales)** | PostgreSQL, SQLite, Python, Pandas, Matplotlib, Seaborn, Excel, Power BI (DAX) | E-Commerce / 52,500+ Orders | Cohort retention, RFM segmentation, logistic churn driver modeling, Star Schema & executive dashboards |
-| 3 | **[Recruiter-QA-Avid](./PROJECTS/Recruiter-QA-Avid)** | FastAPI, React.js, MongoDB, Groq API, Python (Pandas), Excel Pivot Tables | AI Portfolio / Recruiter Analytics | Conversational AVID AI assistant with structured event logging, Pandas analytics & 4-tab Excel Pivot reports |
+| 1 | **[t20Match-Analysis](./t20Match-Analysis)** | Python, Pandas, Power BI, DAX, Power Query | Cricket / T20 World Cup | Best 11 team selection using role-based metric filtering & interactive Power BI dashboard |
+| 2 | **[E-Com-Sales](./E-Com-Sales)** | PostgreSQL, SQLite, Python, Pandas, Matplotlib, Seaborn, Excel, Power BI (DAX) | E-Commerce / 52,500+ Orders | Cohort retention, RFM segmentation, logistic churn driver modeling, Star Schema & executive dashboards |
+| 3 | **[Recruiter-QA-Avid](./Recruiter-QA-Avid)** | FastAPI, React.js, MongoDB, Groq API, Python (Pandas), Excel Pivot Tables | AI Portfolio / Recruiter Analytics | Conversational AVID AI assistant with structured event logging, Pandas analytics & 4-tab Excel Pivot reports |
 
 ---
 

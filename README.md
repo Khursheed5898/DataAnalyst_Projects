@@ -51,7 +51,7 @@ A curated collection of end-to-end Data Analytics, Machine Learning, and Busines
 ---
 
 ## 👤 Author & Connect
-- **Developer:** [Khursheed Alam](https://khursheed4k.vercel.app) 🚀
+- **Developer:** [Khursheed Alam](https://khursheed4k.vercel.app) 
 - **Linkedin:** [Khursheed5898](https://www.linkedin.com/in/khursheed-alam-51a76121b/)
 - **Instagram:** [Khursheed4K](https://www.instagram.com/khursheed4k/)
 

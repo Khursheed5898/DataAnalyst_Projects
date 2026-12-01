@@ -1,0 +1,23 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mpl/
+venv/
+.venv/
+
+# Node / Frontend dependencies (dist/ is kept for standalone FastAPI serving)
+frontend/node_modules/
+node_modules/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

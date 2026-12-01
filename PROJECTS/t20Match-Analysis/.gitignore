@@ -21,6 +21,7 @@ ENV/
 # IDE & Operating System Files
 .vscode/
 .idea/
+.mpl/
 .DS_Store
 Thumbs.db
 desktop.ini

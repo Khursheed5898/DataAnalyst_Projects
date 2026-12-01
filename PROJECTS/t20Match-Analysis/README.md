@@ -94,38 +94,64 @@ The project follows a **Star Schema** relational design:
 
 ---
 
+## 📊 Power BI Dashboard & Visual Insights
+
+### Interactive Power BI Dashboard — Power Hitters / Openers View
+Live Power BI Desktop dashboard showing Strike Rate, Batting Average, Boundary %, and player comparison scatter matrix (`IMG1.png`):
+![T20 World Cup Power BI Dashboard](IMG1.png)
+
+### End-to-End Pipeline & Star Schema Data Model
+![T20 Architecture and Star Schema](visualizations/01_t20_architecture_star_schema.png)
+
+### Top Batters & Top Bowlers Performance Analysis
+| Top 12 Run Scorers & Batting Efficiency | Top 12 Wicket-Takers & Economy Analysis |
+| :---: | :---: |
+| ![Top Batters Performance](visualizations/02_top_batters_performance.png) | ![Top Bowlers Performance](visualizations/03_top_bowlers_performance.png) |
+
+### Tournament Team Wins & Player Role Distribution
+![Tournament Team Wins and Roles](visualizations/04_tournament_team_wins_and_roles.png)
+
+---
+
 ## 📁 Repository Structure
 
 ```
-DataAnalysis_Project/
-└── t20Match_Analysis/
-    ├── t20_csv_files/                    # Cleaned dataset CSVs
-    │   ├── dim_match_summary.csv
-    │   ├── dim_players.csv
-    │   ├── dim_players_no_images.csv
-    │   ├── fact_bating_summary.csv
-    │   └── fact_bowling_summary.csv
-    ├── t20_Data_Preprocessing/           # Data Cleaning & Transformation Notebooks
-    │   └── t20_data_preprocessing.ipynb
-    ├── t20_Json_Files/                   # Raw JSON Scraped Data
-    │   ├── t20_wc_batting_summary.json
-    │   ├── t20_wc_bowling_summary.json
-    │   ├── t20_wc_match_results.json
-    │   └── t20_wc_player_info.json
-    ├── Web_Scrapping_Codes/              # Web Scraper Scripts
-    │   ├── t20_wc_batting_summary.js
-    │   ├── t20_wc_bowling_summary.js
-    │   ├── t20_wc_match_results.js
-    │   └── t20_wc_player_info.js
-    ├── DAX-Measures-and-Calculated-Columns.xlsx  # Complete DAX formula dictionary
-    ├── Step - 01.pbix                   # Initial Dashboard Build
-    ├── Step - 02.pbix                   # Iterative Dashboard Build
-    ├── t20Match_Analysis.ipynb          # Exploratory Data Analysis Notebook
-    ├── t20Match_Analysis.pbix           # Final Complete Power BI Dashboard
-    ├── t20match_Power_Query.pbix        # Power Query Model
-    ├── requirements.txt                 # Python Dependencies
-    ├── .gitignore                       # Git ignore configuration
-    └── README.md                        # Project documentation
+DataAnalyst_Projects/
+└── PROJECTS/
+    └── t20Match-Analysis/
+        ├── t20_csv_files/                    # Cleaned dataset CSVs (Fact & Dim)
+        │   ├── dim_match_summary.csv
+        │   ├── dim_players.csv
+        │   ├── dim_players_no_images.csv
+        │   ├── fact_bating_summary.csv
+        │   └── fact_bowling_summary.csv
+        ├── t20_Data_Preprocessing/           # Data Cleaning & Transformation Notebooks
+        │   └── t20_data_preprocessing.ipynb
+        ├── t20_Json_Files/                   # Raw JSON Scraped Data
+        │   ├── t20_wc_batting_summary.json
+        │   ├── t20_wc_bowling_summary.json
+        │   ├── t20_wc_match_results.json
+        │   └── t20_wc_player_info.json
+        ├── Web_Scrapping_Codes/              # Web Scraper Scripts
+        │   ├── t20_wc_batting_summary.js
+        │   ├── t20_wc_bowling_summary.js
+        │   ├── t20_wc_match_results.js
+        │   └── t20_wc_player_info.js
+        ├── visualizations/                   # Exported architecture & EDA chart PNGs
+        ├── IMG1.png                          # Power BI Dashboard Screenshot
+        ├── DAX-Measures-and-Calculated-Columns.xlsx
+        ├── Dashboarding-Tips.pdf
+        ├── Mock-Up.pptx
+        ├── Step - 01.pbix
+        ├── Step - 02.pbix
+        ├── t20Match_Analysis.ipynb
+        ├── t20Match_Analysis.pbix
+        ├── t20Match_Analysis02.pbix
+        ├── t20match_Power_Query.pbix
+        ├── generate_visuals.py               # Generates architecture & performance charts
+        ├── requirements.txt
+        ├── .gitignore
+        └── README.md
 ```
 
 ---
@@ -134,8 +160,8 @@ DataAnalysis_Project/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/DataAnalysis_Project.git
-cd DataAnalysis_Project/t20Match_Analysis
+git clone https://github.com/Khursheed5898/DataAnalyst_Projects.git
+cd DataAnalyst_Projects/PROJECTS/t20Match-Analysis
 ```
 
 ### 2. Set Up Python Environment

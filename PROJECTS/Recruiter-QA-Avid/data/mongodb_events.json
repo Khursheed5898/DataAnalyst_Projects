@@ -1,0 +1,1066 @@
+[
+  {
+    "event_id": "e815e6fd-d67f-4124-8aca-b02d22fda69e",
+    "session_id": "e6b6109a-07e8-4bd5-bde9-9bb321d6fdd9",
+    "timestamp": "2026-11-25T04:01:38.056109+00:00",
+    "query": "How can I schedule a 15-minute phone screening with Alex?",
+    "response": "You can schedule an introductory interview directly via email at alex.morgan.analyst@example.com or connect on LinkedIn at linkedin.com/in/alexmorgan-analytics. Alex typically replies within 4 hours.",
+    "category": "Contact & Interview",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 141.3,
+    "relevance_score": 0.98,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "ef5ff9e9-242f-41a2-8182-08cd1b992ebd"
+  },
+  {
+    "event_id": "10cd6a61-b97f-4098-81be-614148a2f561",
+    "session_id": "19c2f6fc-fdc5-4b47-8417-59bf91c13a67",
+    "timestamp": "2026-11-28T15:47:38.056109+00:00",
+    "query": "What kind of business stakeholders has Alex presented insights to?",
+    "response": "Alex brings over 3 years of hands-on experience delivering data analytics solutions, automating ETL pipelines, and deploying AI-assisted query applications. Alex has helped teams shorten reporting cycles by 40% and improve decision-making through clear metric visualization.",
+    "category": "Work Experience",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 215.0,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "9a4490fa-e99b-4167-a336-79a0b2e4ad1c"
+  },
+  {
+    "event_id": "93360fd7-350d-45c4-944e-983583970082",
+    "session_id": "9421b3af-d951-4cb3-9a0b-118763132df2",
+    "timestamp": "2026-11-26T13:23:38.056109+00:00",
+    "query": "Does Alex have hands-on experience with Python, Pandas, and MongoDB?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 147.1,
+    "relevance_score": 0.98,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "b235b095-0dcc-49e0-a653-973bb7f36474"
+  },
+  {
+    "event_id": "44430435-f310-460e-89b4-8cd9c9a18d8e",
+    "session_id": "19c2f6fc-fdc5-4b47-8417-59bf91c13a67",
+    "timestamp": "2026-11-29T10:41:38.056109+00:00",
+    "query": "Who created this portfolio website?",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 230.6,
+    "relevance_score": 0.92,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "89960507-49e5-4fd8-b66d-68362ed40241"
+  },
+  {
+    "event_id": "da230ef6-b523-4815-bfd1-65f576bb10ee",
+    "session_id": "e6b6109a-07e8-4bd5-bde9-9bb321d6fdd9",
+    "timestamp": "2026-11-29T03:25:38.056109+00:00",
+    "query": "What is the target base salary or contract hourly rate for Alex?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 152.5,
+    "relevance_score": 0.96,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "07ea13ba-13da-4237-aa88-abf5d42ad288"
+  },
+  {
+    "event_id": "f41a4050-7de7-4103-9bb2-c851d05277fe",
+    "session_id": "b8e6723f-ccdd-47ad-a7c7-10660b3d8696",
+    "timestamp": "2026-11-25T11:58:38.056109+00:00",
+    "query": "Is Alex available for immediate hire or what is the notice period?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 153.8,
+    "relevance_score": 0.93,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "David Chen",
+      "company": "Fintech Innovations Corp"
+    },
+    "_id": "321563e4-f090-490b-98a8-5c018093c5dd"
+  },
+  {
+    "event_id": "fa748a07-36ce-41e0-b00c-e69f07447db3",
+    "session_id": "87cf7a7e-ee2d-45bd-bdc7-477d57618d07",
+    "timestamp": "2026-11-26T22:49:38.056109+00:00",
+    "query": "Tell me a fun fact about this AI assistant.",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 251.6,
+    "relevance_score": 0.87,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "c12f7e69-4a21-4c70-891f-0268df8eebaa"
+  },
+  {
+    "event_id": "3fb29af7-ca62-4986-b3b0-c7929fb62df5",
+    "session_id": "69756576-44c9-4646-8475-69acff7ef725",
+    "timestamp": "2026-11-25T19:07:38.056109+00:00",
+    "query": "Who created this portfolio website?",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 260.4,
+    "relevance_score": 0.91,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "53101315-f20c-4708-9616-0d3a3b2c2d02"
+  },
+  {
+    "event_id": "6ddd52d4-253f-4a36-ad5a-e951cf316220",
+    "session_id": "e6b6109a-07e8-4bd5-bde9-9bb321d6fdd9",
+    "timestamp": "2026-11-28T02:06:38.056109+00:00",
+    "query": "What is Alex's direct email and LinkedIn profile?",
+    "response": "You can schedule an introductory interview directly via email at alex.morgan.analyst@example.com or connect on LinkedIn at linkedin.com/in/alexmorgan-analytics. Alex typically replies within 4 hours.",
+    "category": "Contact & Interview",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 189.0,
+    "relevance_score": 0.97,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "David Chen",
+      "company": "Fintech Innovations Corp"
+    },
+    "_id": "939b3700-631f-486d-a4f2-c8aadf8670c4"
+  },
+  {
+    "event_id": "656f9b24-41b6-4156-9ad1-811c24571a87",
+    "session_id": "2dbcf858-0911-4c7e-8e3c-c44c8b1b37b2",
+    "timestamp": "2026-11-28T20:18:38.056109+00:00",
+    "query": "What libraries in Python does Alex use for data wrangling and analytics?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 288.4,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Sarah Jenkins",
+      "company": "Apex Talent Partners"
+    },
+    "_id": "ccb6f401-c133-4e5d-a240-2f952fcdb2e7"
+  },
+  {
+    "event_id": "80e37427-bf7b-4612-a698-1afbc9ea3c2a",
+    "session_id": "5c29d8fb-102a-4336-8a92-ddd87019620b",
+    "timestamp": "2026-11-27T15:47:38.056109+00:00",
+    "query": "Does Alex have hands-on experience with Python, Pandas, and MongoDB?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 97.5,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "ab17806f-e1c2-42c7-b7f8-2f3d6bde8943"
+  },
+  {
+    "event_id": "b5917ee4-973a-4788-96ca-03f10bc71ccf",
+    "session_id": "9421b3af-d951-4cb3-9a0b-118763132df2",
+    "timestamp": "2026-11-26T02:26:38.056109+00:00",
+    "query": "Can Alex walk me through the Sales & Customer Churn Prediction project?",
+    "response": "Regarding Sales & Customer Churn Predictor: Alex architected this using end-to-end Python data workflows, integrating structured data validation, automated pipeline metrics, and interactive dashboard reporting.",
+    "category": "Project Architecture",
+    "project_topic": "Sales & Customer Churn Predictor",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 203.8,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "fe9f9633-2f5c-4e25-a18e-7a471f1a5b94"
+  },
+  {
+    "event_id": "6d1f22ea-2964-4352-bc6c-ef632d44295d",
+    "session_id": "2dbcf858-0911-4c7e-8e3c-c44c8b1b37b2",
+    "timestamp": "2026-11-25T03:13:38.056109+00:00",
+    "query": "How does the real-time financial data pipeline handle streaming ticker data?",
+    "response": "Regarding Real-Time Financial Data Pipeline: Alex architected this using end-to-end Python data workflows, integrating structured data validation, automated pipeline metrics, and interactive dashboard reporting.",
+    "category": "Project Architecture",
+    "project_topic": "Real-Time Financial Data Pipeline",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 224.9,
+    "relevance_score": 0.92,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "cc7654c2-7863-419d-9c4b-3f98483af4d1"
+  },
+  {
+    "event_id": "750cf696-3f72-461c-b856-5ce14f7069d4",
+    "session_id": "b8e6723f-ccdd-47ad-a7c7-10660b3d8696",
+    "timestamp": "2026-11-28T03:25:38.056109+00:00",
+    "query": "What is Alex's direct email and LinkedIn profile?",
+    "response": "You can schedule an introductory interview directly via email at alex.morgan.analyst@example.com or connect on LinkedIn at linkedin.com/in/alexmorgan-analytics. Alex typically replies within 4 hours.",
+    "category": "Contact & Interview",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 166.7,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Elena Rostova",
+      "company": "CloudScale AI Labs"
+    },
+    "_id": "d43e752a-4f41-4796-83c1-9652fdc376b0"
+  },
+  {
+    "event_id": "de4a18e1-e4d9-4c35-ab9e-4fee0eb2b23d",
+    "session_id": "7664e708-e8e6-4f9c-90ee-58aa56409db1",
+    "timestamp": "2026-11-24T21:44:38.056109+00:00",
+    "query": "Tell me a fun fact about this AI assistant.",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 276.8,
+    "relevance_score": 0.86,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "7e88036a-2a1b-4e7c-bdf2-974eb24bb8e5"
+  },
+  {
+    "event_id": "218a0ff6-418a-496e-9112-6b7e198a4048",
+    "session_id": "2dbcf858-0911-4c7e-8e3c-c44c8b1b37b2",
+    "timestamp": "2026-11-28T04:13:38.056109+00:00",
+    "query": "Can you summarize Alex's key achievements in previous analytics roles?",
+    "response": "Alex brings over 3 years of hands-on experience delivering data analytics solutions, automating ETL pipelines, and deploying AI-assisted query applications. Alex has helped teams shorten reporting cycles by 40% and improve decision-making through clear metric visualization.",
+    "category": "Work Experience",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 130.4,
+    "relevance_score": 0.92,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "eeb64354-e75d-4dd1-83b4-28397d730122"
+  },
+  {
+    "event_id": "4dd82461-3165-4086-99f4-6620e774874b",
+    "session_id": "b8e6723f-ccdd-47ad-a7c7-10660b3d8696",
+    "timestamp": "2026-11-25T19:27:38.056109+00:00",
+    "query": "Is Alex available for immediate hire or what is the notice period?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 102.5,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Elena Rostova",
+      "company": "CloudScale AI Labs"
+    },
+    "_id": "20e5148b-3d9b-4ac1-b1dd-af0c0aa8fa59"
+  },
+  {
+    "event_id": "60508be7-e9b2-4e77-bf70-0fc31c79e193",
+    "session_id": "87cf7a7e-ee2d-45bd-bdc7-477d57618d07",
+    "timestamp": "2026-11-28T22:24:38.056109+00:00",
+    "query": "What libraries in Python does Alex use for data wrangling and analytics?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 171.0,
+    "relevance_score": 0.95,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Elena Rostova",
+      "company": "CloudScale AI Labs"
+    },
+    "_id": "daac6714-1f3c-4bb1-911d-7e6f581a5154"
+  },
+  {
+    "event_id": "5a4c5958-a2f1-4bcc-98b6-e60b0be1688f",
+    "session_id": "69756576-44c9-4646-8475-69acff7ef725",
+    "timestamp": "2026-11-26T22:42:38.056109+00:00",
+    "query": "What libraries in Python does Alex use for data wrangling and analytics?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 146.6,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "David Chen",
+      "company": "Fintech Innovations Corp"
+    },
+    "_id": "3e6429e0-937e-41d2-a4c3-c4cb54173ef5"
+  },
+  {
+    "event_id": "540e4c90-7696-42f3-a756-4ab22ab5c380",
+    "session_id": "c76793c4-3862-43ea-8dcc-7cd6673c65a9",
+    "timestamp": "2026-11-26T15:12:38.056109+00:00",
+    "query": "Can Alex walk me through the Sales & Customer Churn Prediction project?",
+    "response": "Regarding Sales & Customer Churn Predictor: Alex architected this using end-to-end Python data workflows, integrating structured data validation, automated pipeline metrics, and interactive dashboard reporting.",
+    "category": "Project Architecture",
+    "project_topic": "Sales & Customer Churn Predictor",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 154.7,
+    "relevance_score": 0.97,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Sarah Jenkins",
+      "company": "Apex Talent Partners"
+    },
+    "_id": "8aa6b078-0b44-4cdf-ad61-7c45d9bc5e88"
+  },
+  {
+    "event_id": "4ea63eba-d8bb-4581-b115-e880ea31553c",
+    "session_id": "5c29d8fb-102a-4336-8a92-ddd87019620b",
+    "timestamp": "2026-11-25T05:22:38.056109+00:00",
+    "query": "Would Alex consider a full-time Senior Analytics Engineer position?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 182.6,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Jessica Vance",
+      "company": "Vanguard Analytics"
+    },
+    "_id": "9dcf63a2-74a9-4b01-b573-d45528c57489"
+  },
+  {
+    "event_id": "e38e540d-799a-4997-94f2-9298ec7b31bf",
+    "session_id": "19c2f6fc-fdc5-4b47-8417-59bf91c13a67",
+    "timestamp": "2026-11-24T22:16:38.056109+00:00",
+    "query": "How does the real-time financial data pipeline handle streaming ticker data?",
+    "response": "Regarding Real-Time Financial Data Pipeline: Alex architected this using end-to-end Python data workflows, integrating structured data validation, automated pipeline metrics, and interactive dashboard reporting.",
+    "category": "Project Architecture",
+    "project_topic": "Real-Time Financial Data Pipeline",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 153.0,
+    "relevance_score": 0.93,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "f1f9ee50-f397-4c8b-8c00-aa2dd34427a0"
+  },
+  {
+    "event_id": "73efec76-09cf-4c9b-b247-8b19de969a43",
+    "session_id": "5bdeac7c-a629-45ee-81da-58ead2d33028",
+    "timestamp": "2026-11-25T12:49:38.056109+00:00",
+    "query": "What libraries in Python does Alex use for data wrangling and analytics?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 313.7,
+    "relevance_score": 0.96,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Sarah Jenkins",
+      "company": "Apex Talent Partners"
+    },
+    "_id": "868693f0-32ba-496f-b2b8-6763d2aff51a"
+  },
+  {
+    "event_id": "c4c6caad-8a1e-4e97-b1aa-06dc1667b9cf",
+    "session_id": "69756576-44c9-4646-8475-69acff7ef725",
+    "timestamp": "2026-11-27T19:27:38.056109+00:00",
+    "query": "What SQL dialects and NoSQL databases has Alex worked with?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "Real-Time Financial Data Pipeline",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 143.7,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Sarah Jenkins",
+      "company": "Apex Talent Partners"
+    },
+    "_id": "3cd17800-40b8-4009-88b5-07d6c101876c"
+  },
+  {
+    "event_id": "11cdf394-b0a1-4a2b-84a5-84a31222ead6",
+    "session_id": "b8e6723f-ccdd-47ad-a7c7-10660b3d8696",
+    "timestamp": "2026-11-25T06:07:38.056109+00:00",
+    "query": "How many years of professional experience does Alex have as a Data Analyst?",
+    "response": "Alex brings over 3 years of hands-on experience delivering data analytics solutions, automating ETL pipelines, and deploying AI-assisted query applications. Alex has helped teams shorten reporting cycles by 40% and improve decision-making through clear metric visualization.",
+    "category": "Work Experience",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 258.6,
+    "relevance_score": 0.94,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Jessica Vance",
+      "company": "Vanguard Analytics"
+    },
+    "_id": "9e1d10ba-2709-4e24-96b9-2592048e4c0e"
+  },
+  {
+    "event_id": "9ccbfbab-01ae-4eda-b4bc-e14d353adf17",
+    "session_id": "9421b3af-d951-4cb3-9a0b-118763132df2",
+    "timestamp": "2026-11-25T17:52:38.056109+00:00",
+    "query": "What kind of business stakeholders has Alex presented insights to?",
+    "response": "Alex brings over 3 years of hands-on experience delivering data analytics solutions, automating ETL pipelines, and deploying AI-assisted query applications. Alex has helped teams shorten reporting cycles by 40% and improve decision-making through clear metric visualization.",
+    "category": "Work Experience",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 224.9,
+    "relevance_score": 0.92,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "David Chen",
+      "company": "Fintech Innovations Corp"
+    },
+    "_id": "04a52aed-8084-44f6-b1ed-6d5b35632ea4"
+  },
+  {
+    "event_id": "450a094a-1398-4e7d-9d3d-b18bbab27f51",
+    "session_id": "2dbcf858-0911-4c7e-8e3c-c44c8b1b37b2",
+    "timestamp": "2026-11-27T07:04:38.056109+00:00",
+    "query": "Can you summarize Alex's key achievements in previous analytics roles?",
+    "response": "Alex brings over 3 years of hands-on experience delivering data analytics solutions, automating ETL pipelines, and deploying AI-assisted query applications. Alex has helped teams shorten reporting cycles by 40% and improve decision-making through clear metric visualization.",
+    "category": "Work Experience",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 171.8,
+    "relevance_score": 0.97,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Elena Rostova",
+      "company": "CloudScale AI Labs"
+    },
+    "_id": "6823716e-ef3f-4b42-b8ac-5424768369aa"
+  },
+  {
+    "event_id": "d622eb8b-b63c-4372-a5c0-fa0a36fb1faf",
+    "session_id": "5c29d8fb-102a-4336-8a92-ddd87019620b",
+    "timestamp": "2026-11-27T21:51:38.056109+00:00",
+    "query": "Hi there! What cool projects can I see on this portfolio?",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 149.6,
+    "relevance_score": 0.9,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "2fc2aacf-5b8c-467a-b573-d820267abcec"
+  },
+  {
+    "event_id": "1e1ce55f-888b-4341-bccc-c06fe96d4227",
+    "session_id": "9421b3af-d951-4cb3-9a0b-118763132df2",
+    "timestamp": "2026-11-28T22:33:38.056109+00:00",
+    "query": "What libraries in Python does Alex use for data wrangling and analytics?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 228.6,
+    "relevance_score": 0.99,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "906e7105-4af8-485c-ba67-91fb0da90f27"
+  },
+  {
+    "event_id": "e9f8dc0f-12a8-4695-964c-3d264da4c6ba",
+    "session_id": "5c29d8fb-102a-4336-8a92-ddd87019620b",
+    "timestamp": "2026-11-25T00:26:38.056109+00:00",
+    "query": "Is Alex available for immediate hire or what is the notice period?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 288.4,
+    "relevance_score": 0.93,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Sarah Jenkins",
+      "company": "Apex Talent Partners"
+    },
+    "_id": "f72903bd-cd05-41b4-99f6-f191cc93c9fb"
+  },
+  {
+    "event_id": "0c366042-dd9e-44f3-9210-a02cb31884c0",
+    "session_id": "87cf7a7e-ee2d-45bd-bdc7-477d57618d07",
+    "timestamp": "2026-11-25T23:25:38.056109+00:00",
+    "query": "What visual tools did you use to design this website?",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 213.7,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "cece7ed2-0915-4499-91ef-bbd8ffe48c70"
+  },
+  {
+    "event_id": "04f57815-34bd-44da-a56b-8bd552cbfae6",
+    "session_id": "81f83ecf-9b31-4dd6-9a80-9a66ee686857",
+    "timestamp": "2026-11-27T05:23:38.056109+00:00",
+    "query": "Who created this portfolio website?",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 256.7,
+    "relevance_score": 0.88,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "d768a56f-2f9d-4260-bb0d-a4faf5793e7d"
+  },
+  {
+    "event_id": "5a0920f4-2185-4ff9-b916-770c4b0d658d",
+    "session_id": "9421b3af-d951-4cb3-9a0b-118763132df2",
+    "timestamp": "2026-11-29T03:10:38.056109+00:00",
+    "query": "Tell me a fun fact about this AI assistant.",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 125.8,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "9ce9a366-0317-4fc3-b639-9f7137e945de"
+  },
+  {
+    "event_id": "e8c05867-b3f5-4cb8-b002-b0d35d41e0c0",
+    "session_id": "87cf7a7e-ee2d-45bd-bdc7-477d57618d07",
+    "timestamp": "2026-11-28T06:20:38.056109+00:00",
+    "query": "Would Alex consider a full-time Senior Analytics Engineer position?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 301.5,
+    "relevance_score": 0.92,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Jessica Vance",
+      "company": "Vanguard Analytics"
+    },
+    "_id": "9cdb4b64-7b60-453f-8bfb-6ae8a9ec5525"
+  },
+  {
+    "event_id": "547d5e26-0456-490f-b601-c9ed53434878",
+    "session_id": "b8e6723f-ccdd-47ad-a7c7-10660b3d8696",
+    "timestamp": "2026-11-24T21:57:38.056109+00:00",
+    "query": "Can we book an interview slot for Thursday afternoon?",
+    "response": "You can schedule an introductory interview directly via email at alex.morgan.analyst@example.com or connect on LinkedIn at linkedin.com/in/alexmorgan-analytics. Alex typically replies within 4 hours.",
+    "category": "Contact & Interview",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 296.2,
+    "relevance_score": 0.98,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "0a0448ad-c117-4a38-a5f9-d49b908dc682"
+  },
+  {
+    "event_id": "c59835f6-6e68-433e-a835-aae09e0084b1",
+    "session_id": "9421b3af-d951-4cb3-9a0b-118763132df2",
+    "timestamp": "2026-11-25T15:34:38.056109+00:00",
+    "query": "What is Alex's direct email and LinkedIn profile?",
+    "response": "You can schedule an introductory interview directly via email at alex.morgan.analyst@example.com or connect on LinkedIn at linkedin.com/in/alexmorgan-analytics. Alex typically replies within 4 hours.",
+    "category": "Contact & Interview",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 114.4,
+    "relevance_score": 0.93,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "David Chen",
+      "company": "Fintech Innovations Corp"
+    },
+    "_id": "e86b3cee-6ae0-44b9-9175-bff8922b52b1"
+  },
+  {
+    "event_id": "d2a5d970-793b-4f47-8d3a-1065db11326d",
+    "session_id": "c76793c4-3862-43ea-8dcc-7cd6673c65a9",
+    "timestamp": "2026-11-29T11:53:38.056109+00:00",
+    "query": "Hi there! What cool projects can I see on this portfolio?",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 275.0,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "b601dfab-d621-4224-8dd5-4ea0436fbc5f"
+  },
+  {
+    "event_id": "18d601b0-d7f9-4e4a-9016-c675bddbf9ab",
+    "session_id": "5bdeac7c-a629-45ee-81da-58ead2d33028",
+    "timestamp": "2026-11-28T18:35:38.056109+00:00",
+    "query": "What kind of business stakeholders has Alex presented insights to?",
+    "response": "Alex brings over 3 years of hands-on experience delivering data analytics solutions, automating ETL pipelines, and deploying AI-assisted query applications. Alex has helped teams shorten reporting cycles by 40% and improve decision-making through clear metric visualization.",
+    "category": "Work Experience",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 98.3,
+    "relevance_score": 0.93,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "David Chen",
+      "company": "Fintech Innovations Corp"
+    },
+    "_id": "8b1502d6-14b1-476a-9423-7a4db0cb1fbc"
+  },
+  {
+    "event_id": "89e70767-6e7c-4a06-959f-0acbed03976e",
+    "session_id": "5c29d8fb-102a-4336-8a92-ddd87019620b",
+    "timestamp": "2026-11-27T19:50:38.056109+00:00",
+    "query": "What libraries in Python does Alex use for data wrangling and analytics?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 224.7,
+    "relevance_score": 0.98,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "David Chen",
+      "company": "Fintech Innovations Corp"
+    },
+    "_id": "c5db2e50-2198-49c9-ab20-97ce041b897d"
+  },
+  {
+    "event_id": "b8fd1a49-f549-470e-ab04-0ed8045e1251",
+    "session_id": "e6b6109a-07e8-4bd5-bde9-9bb321d6fdd9",
+    "timestamp": "2026-11-25T02:40:38.056109+00:00",
+    "query": "How can I schedule a 15-minute phone screening with Alex?",
+    "response": "You can schedule an introductory interview directly via email at alex.morgan.analyst@example.com or connect on LinkedIn at linkedin.com/in/alexmorgan-analytics. Alex typically replies within 4 hours.",
+    "category": "Contact & Interview",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 198.3,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Sarah Jenkins",
+      "company": "Apex Talent Partners"
+    },
+    "_id": "b8e7fe21-8cce-496a-bacb-f99d0fa054f6"
+  },
+  {
+    "event_id": "3b95e0e5-f327-4c12-a376-f83c6c2f6ab6",
+    "session_id": "69756576-44c9-4646-8475-69acff7ef725",
+    "timestamp": "2026-11-29T04:49:38.056109+00:00",
+    "query": "What machine learning algorithms were compared for the churn predictor?",
+    "response": "Regarding Sales & Customer Churn Predictor: Alex architected this using end-to-end Python data workflows, integrating structured data validation, automated pipeline metrics, and interactive dashboard reporting.",
+    "category": "Project Architecture",
+    "project_topic": "Sales & Customer Churn Predictor",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 111.4,
+    "relevance_score": 0.96,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "202b3a49-d7f4-414f-b199-c2a9cdcb776b"
+  },
+  {
+    "event_id": "128e2fe6-78dc-4422-be93-135869e882da",
+    "session_id": "87cf7a7e-ee2d-45bd-bdc7-477d57618d07",
+    "timestamp": "2026-11-28T03:33:38.056109+00:00",
+    "query": "Can Alex walk me through the Sales & Customer Churn Prediction project?",
+    "response": "Regarding Sales & Customer Churn Predictor: Alex architected this using end-to-end Python data workflows, integrating structured data validation, automated pipeline metrics, and interactive dashboard reporting.",
+    "category": "Project Architecture",
+    "project_topic": "Sales & Customer Churn Predictor",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 101.4,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Elena Rostova",
+      "company": "CloudScale AI Labs"
+    },
+    "_id": "67eb48da-2b48-4dcb-9249-ad570586fd96"
+  },
+  {
+    "event_id": "3fff82c3-288a-44b2-9808-4125e1e542d9",
+    "session_id": "5bdeac7c-a629-45ee-81da-58ead2d33028",
+    "timestamp": "2026-11-28T01:21:38.056109+00:00",
+    "query": "Has Alex worked in cross-functional Agile teams with product managers?",
+    "response": "Alex brings over 3 years of hands-on experience delivering data analytics solutions, automating ETL pipelines, and deploying AI-assisted query applications. Alex has helped teams shorten reporting cycles by 40% and improve decision-making through clear metric visualization.",
+    "category": "Work Experience",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 248.0,
+    "relevance_score": 0.96,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Marcus Brody",
+      "company": "HealthMetrics Global"
+    },
+    "_id": "e63203f3-ab90-4835-bc75-a5cdeb99a220"
+  },
+  {
+    "event_id": "5a33ee8e-5bbd-4488-b05b-7512ed5ff803",
+    "session_id": "69756576-44c9-4646-8475-69acff7ef725",
+    "timestamp": "2026-11-27T21:52:38.056109+00:00",
+    "query": "Tell me a fun fact about this AI assistant.",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 286.1,
+    "relevance_score": 0.87,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "a7faada5-50b9-4fc5-8466-4778452ea662"
+  },
+  {
+    "event_id": "e4bc6699-06b2-4c78-847e-835f4dad2a2c",
+    "session_id": "2dbcf858-0911-4c7e-8e3c-c44c8b1b37b2",
+    "timestamp": "2026-11-28T19:41:38.056109+00:00",
+    "query": "What libraries in Python does Alex use for data wrangling and analytics?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 179.4,
+    "relevance_score": 0.97,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Elena Rostova",
+      "company": "CloudScale AI Labs"
+    },
+    "_id": "f49920b2-4c38-486d-be77-5b51addc3321"
+  },
+  {
+    "event_id": "7ee621f3-2d6a-4ae6-8ab3-6bf4a799babf",
+    "session_id": "19c2f6fc-fdc5-4b47-8417-59bf91c13a67",
+    "timestamp": "2026-11-28T19:10:38.056109+00:00",
+    "query": "Is Alex available for immediate hire or what is the notice period?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 212.9,
+    "relevance_score": 0.94,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Sarah Jenkins",
+      "company": "Apex Talent Partners"
+    },
+    "_id": "0d46c3f7-83f6-480f-a935-ccad35b4faff"
+  },
+  {
+    "event_id": "527c2bf9-0c18-4ce5-9bce-83c51a689e1f",
+    "session_id": "5c29d8fb-102a-4336-8a92-ddd87019620b",
+    "timestamp": "2026-11-28T22:44:38.056109+00:00",
+    "query": "Tell me a fun fact about this AI assistant.",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 144.3,
+    "relevance_score": 0.91,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "28e32a68-7b18-4964-bb00-d1e3fe6f921f"
+  },
+  {
+    "event_id": "144bcc86-1f6a-4fe1-857b-d782bed8cf10",
+    "session_id": "19c2f6fc-fdc5-4b47-8417-59bf91c13a67",
+    "timestamp": "2026-11-25T15:49:38.056109+00:00",
+    "query": "What is Alex's direct email and LinkedIn profile?",
+    "response": "You can schedule an introductory interview directly via email at alex.morgan.analyst@example.com or connect on LinkedIn at linkedin.com/in/alexmorgan-analytics. Alex typically replies within 4 hours.",
+    "category": "Contact & Interview",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 133.5,
+    "relevance_score": 0.95,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Jessica Vance",
+      "company": "Vanguard Analytics"
+    },
+    "_id": "bd1b3a90-ad4f-4b7c-8e88-d10cac9ce925"
+  },
+  {
+    "event_id": "136a3220-1ee2-4d56-a4aa-24982dd35c1e",
+    "session_id": "5c29d8fb-102a-4336-8a92-ddd87019620b",
+    "timestamp": "2026-11-29T16:24:38.056109+00:00",
+    "query": "Is Alex open to remote, hybrid, or on-site Data Analyst positions?",
+    "response": "Alex is immediately available for remote or hybrid Data Analyst, Analytics Engineer, or AI Application roles. Compensation expectations are competitive and open to discussion based on the scope and structure of the role.",
+    "category": "Compensation & Availability",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Recruiter / Talent Lead",
+    "is_recruiter": true,
+    "latency_ms": 244.3,
+    "relevance_score": 0.99,
+    "model_used": "groq/llama-3.3-70b-versatile",
+    "metadata": {
+      "recruiter_name": "Elena Rostova",
+      "company": "CloudScale AI Labs"
+    },
+    "_id": "3e5748d1-b24a-4abb-9aa7-1235e9f0833d"
+  },
+  {
+    "event_id": "3f5de4dd-b3fe-4c9a-b4ec-96e7e86f36a4",
+    "session_id": "c76793c4-3862-43ea-8dcc-7cd6673c65a9",
+    "timestamp": "2026-11-24T21:07:38.056109+00:00",
+    "query": "Hi there! What cool projects can I see on this portfolio?",
+    "response": "Hello! I am AVID, Alex's AI portfolio representative. I can answer questions about Alex's Python data analysis projects, MongoDB event logging pipeline, technical skills, or arrange an interview.",
+    "category": "General Inquiry",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "General Visitor",
+    "is_recruiter": false,
+    "latency_ms": 301.0,
+    "relevance_score": 0.9,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "861e0928-c71c-41ae-bee1-20692df1eaef"
+  },
+  {
+    "event_id": "2b0ae6e2-5ccb-4ff8-b436-2fb8c1745204",
+    "session_id": "test_session_123",
+    "timestamp": "2026-11-29T20:02:29.263509+00:00",
+    "query": "What is Alex's experience with Python, Pandas, and MongoDB?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 0.0,
+    "relevance_score": 0.95,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Test Recruiter",
+      "company": "Top Talent Partners"
+    },
+    "_id": "49609f00-0183-42fb-a902-4d563a9c81fe"
+  },
+  {
+    "event_id": "f3d633da-fae0-4c2f-82d6-be10080f251c",
+    "session_id": "test_session_123",
+    "timestamp": "2026-11-29T20:02:29.268283+00:00",
+    "query": "How does the AVID AI Recruiter Analytics architecture work?",
+    "response": "The AVID AI system integrates Groq API with FastAPI and structured MongoDB event logging. Every recruiter query is parsed, timestamped, and stored with metadata. A Python Pandas analytics engine then groups interaction patterns and exports multi-dimensional Excel Pivot Tables to assess recruiter interests.",
+    "category": "Project Architecture",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 0.0,
+    "relevance_score": 0.95,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "a5c3c759-4d9b-44c6-8da9-96da75955ca5"
+  },
+  {
+    "event_id": "f7428604-3e40-4554-ab70-ce7c101e8646",
+    "session_id": "test_session_123",
+    "timestamp": "2026-12-01T12:27:50.462642+00:00",
+    "query": "What is Alex's experience with Python, Pandas, and MongoDB?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 0.0,
+    "relevance_score": 0.95,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Test Recruiter",
+      "company": "Top Talent Partners"
+    },
+    "_id": "1d29183c-ead7-4b91-aba1-b6fbda1ce2f1"
+  },
+  {
+    "event_id": "8430265a-eccc-4af7-b361-58fed3257041",
+    "session_id": "test_session_123",
+    "timestamp": "2026-12-01T12:27:50.468139+00:00",
+    "query": "How does the AVID AI Recruiter Analytics architecture work?",
+    "response": "The AVID AI system integrates Groq API with FastAPI and structured MongoDB event logging. Every recruiter query is parsed, timestamped, and stored with metadata. A Python Pandas analytics engine then groups interaction patterns and exports multi-dimensional Excel Pivot Tables to assess recruiter interests.",
+    "category": "Project Architecture",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 0.0,
+    "relevance_score": 0.95,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "a6d119e5-df3e-4fdb-9174-c73f20f345e5"
+  },
+  {
+    "event_id": "f7868e49-57de-465b-bc9c-37d44206b986",
+    "session_id": "test_session_123",
+    "timestamp": "2026-12-01T12:33:41.480798+00:00",
+    "query": "What is Alex's experience with Python, Pandas, and MongoDB?",
+    "response": "Alex specializes in Python (Pandas, NumPy, Scikit-learn), MongoDB for document storage, REST APIs, and Microsoft Excel (advanced pivot tables, statistical modeling). For full-stack analytics interfaces, Alex works with React.js and modern API integrations like Groq.",
+    "category": "Skills & Tech Stack",
+    "project_topic": "General / Portfolio",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 0.0,
+    "relevance_score": 0.95,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": "Test Recruiter",
+      "company": "Top Talent Partners"
+    },
+    "_id": "9ece9ac1-96c3-4480-9fd0-ddc0b6116bc4"
+  },
+  {
+    "event_id": "02858113-fc8f-469c-b079-96b90744c27d",
+    "session_id": "test_session_123",
+    "timestamp": "2026-12-01T12:33:41.485794+00:00",
+    "query": "How does the AVID AI Recruiter Analytics architecture work?",
+    "response": "The AVID AI system integrates Groq API with FastAPI and structured MongoDB event logging. Every recruiter query is parsed, timestamped, and stored with metadata. A Python Pandas analytics engine then groups interaction patterns and exports multi-dimensional Excel Pivot Tables to assess recruiter interests.",
+    "category": "Project Architecture",
+    "project_topic": "Interactive Portfolio (AVID AI)",
+    "visitor_type": "Hiring Manager / Tech Lead",
+    "is_recruiter": true,
+    "latency_ms": 0.0,
+    "relevance_score": 0.95,
+    "model_used": "avid-contextual-engine",
+    "metadata": {
+      "recruiter_name": null,
+      "company": null
+    },
+    "_id": "558288a4-db80-4a35-9b2d-a8e0753a4462"
+  }
+]

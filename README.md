@@ -35,16 +35,17 @@ A curated collection of end-to-end Data Analytics, Machine Learning, and Busines
 
 | # | Project Name | Tech Stack | Domain / Dataset | Key Highlights |
 |---|:---|:---|:---|:---|
-| 1 | **[t20Match_Analysis](./t20Match_Analysis)** | Python, Pandas, Power BI, DAX, Power Query | Cricket / T20 World Cup | Best 11 team selection using role-based metric filtering & interactive Power BI dashboard |
+| 1 | **[t20Match-Analysis](./PROJECTS/t20Match-Analysis)** | Python, Pandas, Power BI, DAX, Power Query | Cricket / T20 World Cup | Best 11 team selection using role-based metric filtering & interactive Power BI dashboard |
 | 2 | **[E-Com-Sales](./PROJECTS/E-Com-Sales)** | PostgreSQL, SQLite, Python, Pandas, Matplotlib, Seaborn, Excel, Power BI (DAX) | E-Commerce / 52,500+ Orders | Cohort retention, RFM segmentation, logistic churn driver modeling, Star Schema & executive dashboards |
+| 3 | **[Recruiter-QA-Avid](./PROJECTS/Recruiter-QA-Avid)** | FastAPI, React.js, MongoDB, Groq API, Python (Pandas), Excel Pivot Tables | AI Portfolio / Recruiter Analytics | Conversational AVID AI assistant with structured event logging, Pandas analytics & 4-tab Excel Pivot reports |
 
 ---
 
 ## 🛠️ Global Tech Stack
-- **Languages & Libraries:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `OpenPyXL`, `Requests`, `JSON`)
-- **Databases & Querying:** PostgreSQL, SQLite (CTEs, Window Functions, Views, Indexing)
-- **Analytics & BI Tools:** Microsoft Power BI (Star Schema, DAX, Power Query), Microsoft Excel
-- **Notebooks & Environments:** Jupyter Notebook, VS Code
+- **Languages & Libraries:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `OpenPyXL`, `FastAPI`, `Requests`, `JSON`), React.js (`Vite`)
+- **Databases & Querying:** PostgreSQL, SQLite, MongoDB (CTEs, Window Functions, Views, Event Schemas)
+- **Analytics & BI Tools:** Microsoft Power BI (Star Schema, DAX, Power Query), Microsoft Excel (Pivot Tables, KPI Dashboards)
+- **AI / LLM & Environments:** Groq API (`Llama 3.3`), Jupyter Notebook, VS Code
 - **Version Control & Collaboration:** Git & GitHub
 
 ---

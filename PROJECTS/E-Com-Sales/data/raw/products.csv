@@ -1,0 +1,51 @@
+product_id,product_name,category,base_unit_price,cogs
+PROD_0001,Wireless Noise-Canceling Headphones,Electronics,149.99,68.07
+PROD_0002,Smartwatch Series 5,Electronics,199.99,83.41
+PROD_0003,Ultra-Slim Portable Charger 20000mAh,Electronics,39.99,16.91
+PROD_0004,Bluetooth Waterproof Speaker,Electronics,59.99,25.95
+PROD_0005,4K Ultra HD Streaming Stick,Electronics,49.99,21.83
+PROD_0006,Mechanical Gaming Keyboard,Electronics,89.99,39.92
+PROD_0007,Ergonomic Wireless Mouse,Electronics,34.99,15.6
+PROD_0008,USB-C Multi-Port Hub Adapter,Electronics,29.99,14.46
+PROD_0009,True Wireless Earbuds Pro,Electronics,119.99,59.0
+PROD_0010,Smart Home Security Camera,Electronics,79.99,36.44
+PROD_0011,Organic Cotton Classic T-Shirt,Fashion & Apparel,24.99,14.08
+PROD_0012,Slim-Fit Stretch Denim Jeans,Fashion & Apparel,64.99,32.47
+PROD_0013,Water-Resistant Winter Parka,Fashion & Apparel,149.99,81.26
+PROD_0014,Merino Wool Crewneck Sweater,Fashion & Apparel,79.99,45.3
+PROD_0015,Athletic Quick-Dry Running Shorts,Fashion & Apparel,29.99,12.88
+PROD_0016,Polarized Classic Sunglasses,Fashion & Apparel,45.0,21.47
+PROD_0017,Breathable Mesh Sneakers,Fashion & Apparel,89.99,43.01
+PROD_0018,Genuine Leather Belt,Fashion & Apparel,34.99,16.23
+PROD_0019,Everyday Canvas Backpack,Fashion & Apparel,54.99,22.08
+PROD_0020,Thermal Fleece Zip Hoodie,Fashion & Apparel,59.99,32.81
+PROD_0021,Cast Iron Pre-Seasoned Dutch Oven,Home & Kitchen,69.99,29.4
+PROD_0022,Stainless Steel 10-Piece Cookware Set,Home & Kitchen,189.99,110.04
+PROD_0023,Digital Air Fryer Pro 5.8Qt,Home & Kitchen,99.99,53.91
+PROD_0024,Cold Brew Coffee Maker 1L,Home & Kitchen,29.99,15.13
+PROD_0025,Memory Foam Ergonomic Pillow,Home & Kitchen,44.99,19.25
+PROD_0026,Electric Gooseneck Pour-Over Kettle,Home & Kitchen,59.99,29.56
+PROD_0027,Robot Vacuum Cleaner with Smart Mapping,Home & Kitchen,249.99,111.75
+PROD_0028,Microfiber Luxury Bed Sheet Set,Home & Kitchen,49.99,22.27
+PROD_0029,HEPA Air Purifier for Home,Home & Kitchen,129.99,71.41
+PROD_0030,Bamboo Knife Block Set (6 Pcs),Home & Kitchen,64.99,30.45
+PROD_0031,Vitamin C Brightening Facial Serum,Beauty & Personal Care,28.0,13.47
+PROD_0032,Hyaluronic Acid Daily Moisturizer,Beauty & Personal Care,24.5,13.52
+PROD_0033,Sonic Electric Toothbrush Elite,Beauty & Personal Care,69.99,29.1
+PROD_0034,Argan & Keratin Hair Treatment Mask,Beauty & Personal Care,22.0,11.15
+PROD_0035,Gentle Foaming Daily Cleanser,Beauty & Personal Care,18.5,9.33
+PROD_0036,Sunscreen Broad Spectrum SPF 50,Beauty & Personal Care,21.0,10.01
+PROD_0037,Beard Grooming & Conditioning Kit,Beauty & Personal Care,34.99,19.22
+PROD_0038,Rechargeable Facial Cleansing Brush,Beauty & Personal Care,39.99,22.78
+PROD_0039,Natural Essential Oils Diffuser,Beauty & Personal Care,29.99,14.51
+PROD_0040,Nourishing Overnight Eye Cream,Beauty & Personal Care,32.0,15.43
+PROD_0041,Non-Slip Eco Yoga Mat (6mm),Sports & Fitness,34.99,17.16
+PROD_0042,Adjustable Dumbbell Set (Pair),Sports & Fitness,179.99,95.42
+PROD_0043,High-Density Foam Roller,Sports & Fitness,19.99,10.4
+PROD_0044,Resistance Bands Set (5 Levels),Sports & Fitness,24.99,11.0
+PROD_0045,Insulated Stainless Steel Bottle 32oz,Sports & Fitness,27.99,11.52
+PROD_0046,Digital Jump Rope with Calorie Counter,Sports & Fitness,21.99,12.55
+PROD_0047,Compact Foldable Exercise Bike,Sports & Fitness,219.99,98.33
+PROD_0048,Deep Tissue Percussion Muscle Massager,Sports & Fitness,89.99,46.34
+PROD_0049,Running Hydration Vest Pack,Sports & Fitness,45.0,24.71
+PROD_0050,Kettlebell Solid Cast Iron 16kg,Sports & Fitness,54.99,24.97

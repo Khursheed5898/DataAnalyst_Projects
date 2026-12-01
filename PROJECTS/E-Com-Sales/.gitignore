@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.mpl/
+data/.mpl/
+.vscode/
+.idea/

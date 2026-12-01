@@ -1,0 +1,152 @@
+// =====================================================================
+// POWER BI DAX MEASURES REPOSITORY
+// Project: E-Commerce Sales & Customer Churn Analysis
+// Author: Data Analyst Portfolio
+// =====================================================================
+
+// --- 1. CORE FINANCIAL & SALES MEASURES ---
+
+Total Orders = 
+DISTINCTCOUNT(fact_orders[order_id])
+
+Total Delivered Orders = 
+CALCULATE(
+    [Total Orders],
+    fact_orders[order_status] = "Delivered"
+)
+
+Total Net Revenue = 
+SUM(fact_orders[net_amount])
+
+Total COGS = 
+SUM(fact_orders[order_cogs])
+
+Total Gross Profit = 
+[Total Net Revenue] - [Total COGS]
+
+Gross Profit Margin % = 
+DIVIDE([Total Gross Profit], [Total Net Revenue], 0)
+
+Average Order Value (AOV) = 
+DIVIDE([Total Net Revenue], [Total Orders], 0)
+
+Total Discount Given = 
+SUM(fact_orders[discount_amount])
+
+Average Discount % = 
+AVERAGE(fact_orders[discount_percent])
+
+
+// --- 2. TIME INTELLIGENCE & REVENUE TREND MEASURES ---
+
+Prior Month Revenue = 
+CALCULATE(
+    [Total Net Revenue],
+    DATEADD(dim_date[date], -1, MONTH)
+)
+
+MoM Revenue Growth % = 
+VAR CurrentRev = [Total Net Revenue]
+VAR PriorRev = [Prior Month Revenue]
+RETURN
+DIVIDE(CurrentRev - PriorRev, PriorRev, 0)
+
+Prior Year Revenue = 
+CALCULATE(
+    [Total Net Revenue],
+    SAMEPERIODLASTYEAR(dim_date[date])
+)
+
+YoY Revenue Growth % = 
+VAR CurrentRev = [Total Net Revenue]
+VAR PYRev = [Prior Year Revenue]
+RETURN
+DIVIDE(CurrentRev - PYRev, PYRev, 0)
+
+YTD Cumulative Revenue = 
+TOTALYTD([Total Net Revenue], dim_date[date])
+
+Revenue 3-Month Moving Average = 
+VAR NumMonths = 3
+VAR LastVisibleDate = MAX(dim_date[date])
+VAR Period = DATESINPERIOD(dim_date[date], LastVisibleDate, -NumMonths, MONTH)
+RETURN
+CALCULATE(
+    AVERAGEX(VALUES(dim_date[year_month]), [Total Net Revenue]),
+    Period
+)
+
+
+// --- 3. CUSTOMER, CLV & CHURN MEASURES ---
+
+Total Customers = 
+DISTINCTCOUNT(dim_customers[customer_id])
+
+Active Customers = 
+CALCULATE(
+    [Total Customers],
+    dim_customers[is_churned] = 0
+)
+
+Churned Customers = 
+CALCULATE(
+    [Total Customers],
+    dim_customers[is_churned] = 1
+)
+
+Churn Rate % = 
+DIVIDE([Churned Customers], [Total Customers], 0)
+
+Customer Retention Rate % = 
+1 - [Churn Rate %]
+
+Customer Lifetime Value (Historical Spend CLV) = 
+AVERAGEX(
+    VALUES(dim_customers[customer_id]),
+    CALCULATE(SUM(fact_orders[net_amount]))
+)
+
+Realized Profit CLV = 
+AVERAGEX(
+    VALUES(dim_customers[customer_id]),
+    CALCULATE([Total Gross Profit])
+)
+
+Repeat Purchase Rate % = 
+VAR MultiOrderCusts = 
+    CALCULATE(
+        DISTINCTCOUNT(dim_customers[customer_id]),
+        FILTER(dim_customers, [Total Orders] > 1)
+    )
+RETURN
+DIVIDE(MultiOrderCusts, [Total Customers], 0)
+
+
+// --- 4. DELIVERY & SERVICE QUALITY MEASURES ---
+
+Delayed Orders Count = 
+CALCULATE(
+    [Total Orders],
+    fact_orders[is_delayed] = 1
+)
+
+On-Time Delivery Rate % = 
+VAR Delayed = [Delayed Orders Count]
+VAR TotalDeliv = [Total Delivered Orders]
+RETURN
+DIVIDE(TotalDeliv - Delayed, TotalDeliv, 0)
+
+Average Delivery Delay Days = 
+AVERAGE(fact_orders[delivery_delay_days])
+
+
+// --- 5. REGIONAL VARIANCE & BENCHMARKING MEASURES ---
+
+Regional 2025 Target Sales = 
+SUM(dim_regions[target_sales_2025])
+
+Regional Sales Variance ($) = 
+[Total Net Revenue] - [Regional 2025 Target Sales]
+
+Regional Sales Variance % = 
+DIVIDE([Regional Sales Variance ($)], [Regional 2025 Target Sales], 0)

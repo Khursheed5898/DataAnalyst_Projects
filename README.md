@@ -36,12 +36,14 @@ A curated collection of end-to-end Data Analytics, Machine Learning, and Busines
 | # | Project Name | Tech Stack | Domain / Dataset | Key Highlights |
 |---|:---|:---|:---|:---|
 | 1 | **[t20Match_Analysis](./t20Match_Analysis)** | Python, Pandas, Power BI, DAX, Power Query | Cricket / T20 World Cup | Best 11 team selection using role-based metric filtering & interactive Power BI dashboard |
+| 2 | **[E-Com-Sales](./PROJECTS/E-Com-Sales)** | PostgreSQL, SQLite, Python, Pandas, Matplotlib, Seaborn, Excel, Power BI (DAX) | E-Commerce / 52,500+ Orders | Cohort retention, RFM segmentation, logistic churn driver modeling, Star Schema & executive dashboards |
 
 ---
 
 ## 🛠️ Global Tech Stack
-- **Languages & Libraries:** Python (`Pandas`, `NumPy`, `Requests`, `JSON`)
-- **Analytics & BI Tools:** Microsoft Power BI, DAX, Power Query, Excel
+- **Languages & Libraries:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `OpenPyXL`, `Requests`, `JSON`)
+- **Databases & Querying:** PostgreSQL, SQLite (CTEs, Window Functions, Views, Indexing)
+- **Analytics & BI Tools:** Microsoft Power BI (Star Schema, DAX, Power Query), Microsoft Excel
 - **Notebooks & Environments:** Jupyter Notebook, VS Code
 - **Version Control & Collaboration:** Git & GitHub
 

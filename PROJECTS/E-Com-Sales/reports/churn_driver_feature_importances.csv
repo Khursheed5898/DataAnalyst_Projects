@@ -1,0 +1,7 @@
+Feature,Std_Coeff,Odds_Ratio,RF_Importance
+Order Frequency (Lifetime Orders),-0.7691,0.4634,42.65
+Total Spend / Monetary ($),-0.4421,0.6427,24.51
+Total Delivery Delays Experienced,-0.3074,0.7354,17.04
+Average Order Value ($),0.1969,1.2176,10.92
+Average Discount Sensitivity (%),-0.0821,0.9211,4.55
+Average Delay Turnaround Days,0.0058,1.0058,0.32
